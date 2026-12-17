@@ -1,6 +1,6 @@
 /* Overall website styling */
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Roboto', Arial, sans-serif;
     background-color: #f0f4f8;
     color: #333333;
     margin: 0;
@@ -73,6 +73,7 @@ footer {
 nav {
     background-color: #0b132b;
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     gap: 30px;
