@@ -1,27 +1,27 @@
-# Rupesh Chahar — CSS Resume Website
+# Personal Resume Website
 
-Personal resume website created for the CSS assignment.
+This is my personal resume website made using HTML and CSS
+for my Web Development assignment.
 
-## CSS concepts demonstrated
+## Improvements Made
 
-- External CSS stylesheet
-- Google Fonts
-- Element, class and ID selectors
-- CSS variables
-- Flexbox navigation and layouts
-- CSS Grid for cards and sections
-- Relative/absolute positioning
-- Sticky navigation
-- Hover effects and transitions
-- Colors, typography, spacing and alignment
-- Responsive media queries for mobile/tablet screens
+- Used Roboto font for better readability.
+- Added a consistent colour scheme.
+- Created a navigation bar using Flexbox.
+- Arranged skills using CSS Grid.
+- Used element, class and ID selectors.
+- Added a circular profile photograph.
+- Improved spacing using margins and padding.
+- Added hover effects to navigation links.
+- Styled the certifications table.
+- Used media queries for mobile screens.
 
 ## Files
 
-- `index.html` — resume content
-- `style.css` — all styling
-- `README.md` — project notes
+- index.html
+- style.css
+- profile.jpeg
 
-## Hosting
+## Technologies Used
 
-The project can be hosted with GitHub Pages from the same repository used for the HTML module.
+HTML and CSS.
